@@ -49,7 +49,7 @@
 ### 3. 配置并启动
 
 ```bash
-git clone https://github.com/hicccc77/wechat-persona-bot.git
+git clone https://github.com/TdG233/wechat-persona-bot.git
 cd wechat-persona-bot
 pip install wx4py
 
