@@ -1,0 +1,22 @@
+{
+    "ai": {
+        "base_url": "https://api.deepseek.com",
+        "model": "deepseek-chat",
+        "api_key": "YOUR_API_KEY_HERE",
+        "api_format": "completions"
+    },
+    "bot": {
+        "auto_reply_enabled": true,
+        "monitor_all_contacts": false,
+        "allowed_contacts": ["CONTACT_NAME"],
+        "blocked_contacts": [
+            "文件传输助手", "微信团队", "QQ邮箱提醒",
+            "京东购物", "美团", "外卖",
+            "拼多多", "淘宝", "支付宝"
+        ],
+        "max_replies_per_hour": 30,
+        "poll_interval_seconds": 2.0,
+        "context_size": 10,
+        "group_chats": ["GROUP_NAME"]
+    }
+}
